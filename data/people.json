@@ -237,6 +237,30 @@
     "active": true
   },
   {
+    "id": "shweta",
+    "name": "Shweta",
+    "role": "Researcher",
+    "group": "Research Team",
+    "subgroup": "Researchers",
+    "affiliation": "Prompt Engineer & Computational Linguist",
+    "initials": "Sh",
+    "photo": "",
+    "url": "https://in.linkedin.com/in/shweta211",
+    "active": true
+  },
+  {
+    "id": "maibam-somobala-devi ",
+    "name": "Maibam Somobala Devi",
+    "role": "Researcher",
+    "group": "Research Team",
+    "subgroup": "Researchers",
+    "affiliation": "Linguistic",
+    "initials": "MS",
+    "photo": "",
+    "url": "https://www.linkedin.com/in/maibam-somobala-4abb5927a",
+    "active": true
+  },
+  {
     "id": "kanal-trivedi",
     "name": "Kanal Trivedi",
     "role": "Past member",
